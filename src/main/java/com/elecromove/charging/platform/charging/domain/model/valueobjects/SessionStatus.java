@@ -1,5 +1,10 @@
 package com.elecromove.charging.platform.charging.domain.model.valueobjects;
 
-public class SessionStatus
-{
+
+
+public enum SessionStatus {
+    PENDING,
+    COMPLETED,
+    CANCELLED,
+    REJECTED
 }
